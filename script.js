@@ -1,5 +1,5 @@
 // Replace this with your actual Google Apps Script Web App URL
-const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxrrSluYzOisHPTdwHLoc66v0sy0JArf73GVS7nEoOR0vvcCYjt3U2BRDl9fIA4GMJvvw/exec';
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxfe0jwa9tqkKCs0qyXFrOEGVtXDQosYIoYbqfznDOg_gZc1ZMValuvJPa7otcw_yiMUA/exec';
 
 // Get form elements
 const form = document.getElementById('emailForm');
@@ -101,13 +101,11 @@ function isValidPhone(phone) {
 function showMessage(text, type) {
     messageDiv.textContent = text;
     messageDiv.className = `message ${type}`;
-    messageDiv.classList.remove('hidden');
-    
-    // Auto-hide success message after 5 seconds
+
+    // On success, leave only the logo and the thank-you message
     if (type === 'success') {
-        setTimeout(() => {
-            messageDiv.classList.add('hidden');
-        }, 5000);
+        document.querySelector('.form-title').style.display = 'none';
+        form.style.display = 'none';
     }
 }
 
