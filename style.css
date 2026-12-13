@@ -16,12 +16,30 @@ body {
 
 .container {
     width: 100%;
-    max-width: 500px;
+    max-width: 940px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+    margin: 0 auto;
+}
+
+.form-column {
+    width: 100%;
+    max-width: 400px;
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
-    margin: 0 auto;
+}
+
+.flier {
+    display: block;
+    min-width: 0;
+    max-width: min(480px, 100%);
+    max-height: calc(100vh - 40px);
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
 }
 
 .logo {
@@ -146,14 +164,23 @@ body {
     border: 1px solid #f5c6cb;
 }
 
+/* Stack the flier under the form on phones and small tablets */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .flier {
+        max-width: min(400px, 100%);
+        max-height: none;
+    }
+}
+
 /* Responsive Design */
 @media (max-width: 480px) {
     body {
         padding: 15px;
-    }
-
-    .container {
-        max-width: 100%;
     }
 
     .logo {

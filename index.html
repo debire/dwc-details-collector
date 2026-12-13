@@ -9,56 +9,60 @@
 </head>
 <body>
     <div class="container">
-        <img src="logo.svg" alt="DWC Logo" class="logo">
+        <div class="form-column">
+            <img src="logo.svg" alt="DWC Logo" class="logo">
         
-        <div class="form-container">
-            <h2 class="form-title">Input your details below</h2>
+            <div class="form-container">
+                <h2 class="form-title">Input your details below</h2>
             
-            <form id="emailForm">
-                <input 
-                    type="text" 
-                    id="firstName" 
-                    name="firstName" 
-                    placeholder="First Name" 
-                    required
-                    class="form-input"
-                >
+                <form id="emailForm">
+                    <input 
+                        type="text" 
+                        id="firstName" 
+                        name="firstName" 
+                        placeholder="First Name" 
+                        required
+                        class="form-input"
+                    >
                 
-                <input 
-                    type="text" 
-                    id="surname" 
-                    name="surname" 
-                    placeholder="Surname" 
-                    required
-                    class="form-input"
-                >
+                    <input 
+                        type="text" 
+                        id="surname" 
+                        name="surname" 
+                        placeholder="Surname" 
+                        required
+                        class="form-input"
+                    >
                 
-                <input 
-                    type="email" 
-                    id="email" 
-                    name="email" 
-                    placeholder="Email Address" 
-                    required
-                    class="form-input"
-                >
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        placeholder="Email Address" 
+                        required
+                        class="form-input"
+                    >
                 
-                <input 
-                    type="tel" 
-                    id="phone" 
-                    name="phone" 
-                    placeholder="Phone Number" 
-                    required
-                    class="form-input"
-                >
+                    <input 
+                        type="tel" 
+                        id="phone" 
+                        name="phone" 
+                        placeholder="Phone Number" 
+                        required
+                        class="form-input"
+                    >
                 
-                <button type="submit" class="submit-btn" id="submitBtn">
-                    <span id="btnText">Submit</span>
-                    <span id="loader" class="loader hidden"></span>
-                </button>
-            </form>
+                    <button type="submit" class="submit-btn" id="submitBtn">
+                        <span id="btnText">Submit</span>
+                        <span id="loader" class="loader hidden"></span>
+                    </button>
+                </form>
             
-            <div id="message" class="message hidden"></div>
+                <div id="message" class="message hidden"></div>
+            </div>
         </div>
+
+        <img src="dwcflier.jpeg" alt="DWC event flier" class="flier">
     </div>
 
     <script src="script.js"></script>
